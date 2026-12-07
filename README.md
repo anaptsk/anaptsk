@@ -3,8 +3,6 @@
 - 🟢 Available for collab
 - 👩🏻‍💻 Improving my skills by coding MVPs of my ideas
 - 🌱 Learning Typescript and React Native, more skills in line
-- 🐶 Dog content makes my day
-
 
 
 <!-- <br />
